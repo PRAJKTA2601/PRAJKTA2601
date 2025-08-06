@@ -1,3 +1,9 @@
+## Hi there 👋
+
+<!--
+**PRAJKTA2601/PRAJKTA2601** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-->
+
 # 💫 Hi, I'm Prajakta Atapadkar
 
 🎓 B.Tech in Computer Science and Engineering at Bharati Vidyapeeth (Deemed to be University), College of Engineering and Technology  
@@ -49,7 +55,8 @@
 - 🔹 **Timetable Generator:** Automatically generates optimized academic timetables without conflicts  
 - 🔹 **IoT Smart Band:** Smart wearable prototype integrating sensors for real-time health tracking  
 - 🔹 **Dashboard:** Interactive analytics dashboard built with Django for visualizing and managing data  
-- 🔹 **MMRDA Intranet Portal:** A full-featured internal portal for government officers with circulars, profile management, and automation tools
+- 🔹 **MMRDA Intranet Portal:** Role-based internal portal for MMRDA with attendance viewer, notice board, grievance tracker, and real-time data integration using Firebase & React  
+  🔗 [GitHub Repo](https://github.com/PRAJKTA2601/mmrda-intranet-portal)
 
 ---
 
