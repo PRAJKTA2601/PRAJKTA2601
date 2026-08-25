@@ -1,0 +1,59 @@
+<svg width="480" height="220" viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="s-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#ff6ec7"/>
+    <stop offset="100%" stop-color="#7f5bff"/>
+  </linearGradient>
+  <linearGradient id="s-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#1a0b2e"/>
+    <stop offset="100%" stop-color="#2d0f4e"/>
+  </linearGradient>
+</defs>
+<rect width="480" height="220" rx="16" fill="url(#s-bg)" stroke="#7f5bff" stroke-opacity="0.35"/>
+<text x="24" y="34" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Prajakta's GitHub Stats</text>
+
+<!-- rank ring -->
+<g transform="translate(90,128)">
+  <circle r="58" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="10"/>
+  <circle r="58" fill="none" stroke="url(#s-grad)" stroke-width="10" stroke-linecap="round"
+    stroke-dasharray="364" stroke-dashoffset="364" transform="rotate(-90)">
+    <animate attributeName="stroke-dashoffset" from="364" to="95" dur="1.6s" begin="0.3s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.3 1"/>
+  </circle>
+  <text y="-4" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#c9a9ff">Rank</text>
+  <text y="20" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#ffffff">B+</text>
+</g>
+
+<!-- stat rows -->
+<g font-family="Segoe UI, sans-serif" font-size="14" fill="#e6d6ff">
+  <g opacity="0" transform="translate(0,0)">
+    <animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.5s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="40,0;0,0" begin="0.4s" dur="0.5s" fill="freeze"/>
+    <text x="200" y="70">⭐ Total Stars Earned</text>
+    <text x="440" y="70" text-anchor="end" font-weight="700" fill="#ff9ee6">5</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.5s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="40,0;0,0" begin="0.6s" dur="0.5s" fill="freeze"/>
+    <text x="200" y="102">📦 Public Repositories</text>
+    <text x="440" y="102" text-anchor="end" font-weight="700" fill="#ff9ee6">14</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="0.5s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="40,0;0,0" begin="0.8s" dur="0.5s" fill="freeze"/>
+    <text x="200" y="134">🦈 Achievement</text>
+    <text x="440" y="134" text-anchor="end" font-weight="700" fill="#ff9ee6">Pull Shark</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1s" dur="0.5s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="40,0;0,0" begin="1s" dur="0.5s" fill="freeze"/>
+    <text x="200" y="166">👥 Followers</text>
+    <text x="440" y="166" text-anchor="end" font-weight="700" fill="#ff9ee6">1</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.5s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="40,0;0,0" begin="1.2s" dur="0.5s" fill="freeze"/>
+    <text x="200" y="198">📅 Member Since</text>
+    <text x="440" y="198" text-anchor="end" font-weight="700" fill="#ff9ee6">2023</text>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,52 @@
+<svg width="480" height="220" viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="l-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#1a0b2e"/>
+    <stop offset="100%" stop-color="#2d0f4e"/>
+  </linearGradient>
+</defs>
+<rect width="480" height="220" rx="16" fill="url(#l-bg)" stroke="#7f5bff" stroke-opacity="0.35"/>
+<text x="24" y="34" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Most Used Languages</text>
+
+<g font-family="Segoe UI, sans-serif" font-size="13" fill="#e6d6ff">
+  <!-- Python -->
+  <text x="24" y="66">Python</text>
+  <text x="456" y="66" text-anchor="end" fill="#ff9ee6">38%</text>
+  <rect x="24" y="72" width="432" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="24" y="72" height="10" rx="5" fill="#3572A5">
+    <animate attributeName="width" from="0" to="164" dur="1s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.3 1"/>
+  </rect>
+
+  <!-- JavaScript -->
+  <text x="24" y="98">JavaScript</text>
+  <text x="456" y="98" text-anchor="end" fill="#ff9ee6">27%</text>
+  <rect x="24" y="104" width="432" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="24" y="104" height="10" rx="5" fill="#f1e05a">
+    <animate attributeName="width" from="0" to="117" dur="1s" begin="0.4s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.3 1"/>
+  </rect>
+
+  <!-- HTML -->
+  <text x="24" y="130">HTML</text>
+  <text x="456" y="130" text-anchor="end" fill="#ff9ee6">18%</text>
+  <rect x="24" y="136" width="432" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="24" y="136" height="10" rx="5" fill="#e34c26">
+    <animate attributeName="width" from="0" to="78" dur="1s" begin="0.6s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.3 1"/>
+  </rect>
+
+  <!-- CSS -->
+  <text x="24" y="162">CSS</text>
+  <text x="456" y="162" text-anchor="end" fill="#ff9ee6">12%</text>
+  <rect x="24" y="168" width="432" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="24" y="168" height="10" rx="5" fill="#563d7c">
+    <animate attributeName="width" from="0" to="52" dur="1s" begin="0.8s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.3 1"/>
+  </rect>
+
+  <!-- C++ -->
+  <text x="24" y="194">C++</text>
+  <text x="456" y="194" text-anchor="end" fill="#ff9ee6">5%</text>
+  <rect x="24" y="200" width="432" height="10" rx="5" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="24" y="200" height="10" rx="5" fill="#f34b7d">
+    <animate attributeName="width" from="0" to="22" dur="1s" begin="1s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.3 1"/>
+  </rect>
+</g>
+</svg>
